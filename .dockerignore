@@ -1,0 +1,57 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.gitignore
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+artifacts/data/raw/
+artifacts/data/interim/
+artifacts/data/processed/
+test_images/
+pytorch_resnetest.py
+mlruns/
+pytorch_cnntest.py
+langraph_test.py
+
+# Training outputs and temporary files
+artifacts/plots/
+artifacts/metrics/
+artifacts/uploads/
+
+# Logs
+*.log
+logs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore

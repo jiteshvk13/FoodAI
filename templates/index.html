@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodAI | Smart Food Assistant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">Food<span>AI.</span></div>
+
+            <p class="nav-title">MENU</p>
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="#dashboard" class="active">🏠 Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="#recognition">📷 Food Recognition</a>
+                </li>
+
+                <li>
+                    <a href="#results">📖 Recipe & Nutrition</a>
+                </li>
+
+                <li>
+                    <a href="#chat">💬 AI Food Chat</a>
+                </li>
+
+            </ul>
+
+            <div class="sidebar-bottom">
+                Powered by AI<br>
+                FoodAI Assistant v1.0
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content" id="dashboard">
+
+            <!-- Top Navigation -->
+
+            <header class="topbar">
+
+                <h2>Dashboard</h2>
+
+                <div class="user-profile">
+
+                    <div class="avatar">U</div>
+
+                    <span>FoodAI User</span>
+
+                </div>
+
+            </header>
+
+
+            <!-- Hero Section -->
+
+            <section class="hero">
+
+                <span class="hero-tag">YOUR SMART FOOD ASSISTANT</span>
+
+                <h1>
+                    Discover what's<br>
+                    on your plate.
+                </h1>
+
+                <p>
+                    Upload a food image and let artificial intelligence
+                    recognize your meal, explore recipes and discover
+                    nutritional information.
+                </p>
+
+            </section>
+
+
+            <!-- Dashboard Content -->
+
+            <div class="section-heading" id="recognition">
+
+                <h2>Food Intelligence</h2>
+
+                <p>
+                    Start by uploading an image of your food.
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <!-- Upload Card -->
+
+                <section class="card">
+
+                    <h3>Food Recognition</h3>
+
+                    <p class="card-description">
+                        Upload an image to identify your food.
+                    </p>
+
+
+                    <form id="imageForm">
+
+                        <!-- Image Upload -->
+
+                        <label class="upload-area" for="foodImage">
+
+                            <div class="upload-icon">📸</div>
+
+                            <h4>Click to upload your food image</h4>
+
+                            <p>JPEG, PNG or WEBP supported</p>
+
+                            <input type="file" id="foodImage" name="image" accept="image/jpeg,image/png,image/webp"
+                                required>
+
+                            <img id="imagePreview" class="preview-image" alt="Selected food image">
+
+                        </label>
+
+
+                        <!-- Model Selection -->
+
+                        <div class="form-group">
+
+                            <label for="modelType">
+                                Select Classification Model
+                            </label>
+
+                            <select id="modelType" name="model_type">
+
+                                <option value="resnet50">
+                                    ResNet50 - Transfer Learning
+                                </option>
+
+                                <option value="cnn">
+                                    Custom CNN
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- User Choice -->
+
+                        <div class="form-group">
+
+                            <label for="userChoice">
+                                What would you like to explore?
+                            </label>
+
+                            <select id="userChoice" name="user_choice">
+
+                                <option value="both">
+                                    Recipe & Nutrition
+                                </option>
+
+                                <option value="recipe">
+                                    Recipe Only
+                                </option>
+
+                                <option value="nutrition">
+                                    Nutrition Only
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Submit Button -->
+
+                        <button type="submit" class="primary-btn" id="analyzeBtn">
+                            Analyze Food →
+                        </button>
+
+
+                        <!-- Upload Status -->
+
+                        <p id="uploadStatus" class="status"></p>
+
+                    </form>
+
+                </section>
+
+
+                <!-- Features Card -->
+
+                <section class="card">
+
+                    <h3>What FoodAI can do</h3>
+
+                    <p class="card-description">
+                        Explore the intelligence behind your food.
+                    </p>
+
+
+                    <div class="feature-list">
+
+                        <!-- Feature 1 -->
+
+                        <div class="feature">
+
+                            <div class="feature-icon">🔍</div>
+
+                            <div>
+
+                                <h4>Food Recognition</h4>
+
+                                <p>
+                                    Identify supported food categories
+                                    using deep learning models.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Feature 2 -->
+
+                        <div class="feature">
+
+                            <div class="feature-icon">🍳</div>
+
+                            <div>
+
+                                <h4>Recipe Generation</h4>
+
+                                <p>
+                                    Discover ingredients and step-by-step
+                                    cooking instructions.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Feature 3 -->
+
+                        <div class="feature">
+
+                            <div class="feature-icon">🥗</div>
+
+                            <div>
+
+                                <h4>Nutrition Information</h4>
+
+                                <p>
+                                    Explore generic nutritional reference
+                                    values per 100 grams.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Feature 4 -->
+
+                        <div class="feature">
+
+                            <div class="feature-icon">🤖</div>
+
+                            <div>
+
+                                <h4>AI Food Assistant</h4>
+
+                                <p>
+                                    Ask food-related questions and get
+                                    intelligent responses.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- Results Section -->
+
+            <section class="result-section" id="results">
+
+                <div class="section-heading">
+
+                    <h2>Your Food Analysis</h2>
+
+                    <p>
+                        Results generated by AI workflow.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="result-content" id="resultContent"></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Chat Section -->
+
+            <section class="chat-section" id="chat">
+
+                <div class="section-heading">
+
+                    <h2>AI Food Assistant</h2>
+
+                    <p>
+                        Have a food-related question? Ask your assistant.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <!-- Chat Messages -->
+
+                    <div class="chat-box" id="chatBox">
+
+                        <div class="chat-message ai-message">
+
+                            Hello! I'm your FoodAI assistant.
+
+                            Ask me anything about food, recipes or cooking.
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Chat Input -->
+
+                    <form class="chat-input" id="chatForm">
+
+                        <input type="text" id="chatMessage" placeholder="Ask something about food..." required>
+
+                        <button type="submit" id="chatSendBtn">
+                            Send
+                        </button>
+
+                    </form>
+
+
+                    <!-- Chat Status -->
+
+                    <p id="chatStatus" class="status"></p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- External JavaScript -->
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+
+    <!-- HTML Sanitizer -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+    <!-- Your Application JavaScript -->
+    <script src="{{ url_for('static', path='app.js') }}" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+2026-11-27 18:41:53,564 - INFO - Loading ResNet50 model
+2026-11-27 18:41:53,565 - INFO - Initializing ResNet50 Model
+2026-11-27 18:41:54,233 - INFO - ResNet50 Model Created Successfully
+2026-11-27 18:41:54,233 - INFO - Loading ResNet50 checkpoint
+2026-11-27 18:41:54,416 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 18:41:54,425 - INFO - ResNet50 model loaded successfully
+2026-11-27 18:41:54,425 - INFO - Starting ResNet50 prediction
+2026-11-27 18:41:54,649 - INFO - Prediction completed: pizza
+2026-11-27 18:43:00,905 - INFO - Loading ResNet50 model
+2026-11-27 18:43:00,906 - INFO - Initializing ResNet50 Model
+2026-11-27 18:43:01,454 - INFO - ResNet50 Model Created Successfully
+2026-11-27 18:43:01,455 - INFO - Loading ResNet50 checkpoint
+2026-11-27 18:43:01,569 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 18:43:01,577 - INFO - ResNet50 model loaded successfully
+2026-11-27 18:43:01,577 - INFO - Starting ResNet50 prediction
+2026-11-27 18:43:01,672 - INFO - Prediction completed: pizza
+2026-11-27 18:55:07,112 - INFO - Loading ResNet50 model
+2026-11-27 18:55:07,113 - INFO - Initializing ResNet50 Model
+2026-11-27 18:55:07,624 - INFO - ResNet50 Model Created Successfully
+2026-11-27 18:55:07,625 - INFO - Loading ResNet50 checkpoint
+2026-11-27 18:55:07,733 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 18:55:07,741 - INFO - ResNet50 model loaded successfully
+2026-11-27 18:55:07,741 - INFO - Starting ResNet50 prediction
+2026-11-27 18:55:07,866 - INFO - Prediction completed: waffles
+2026-11-27 18:55:37,588 - INFO - Loading ResNet50 model
+2026-11-27 18:55:37,589 - INFO - Initializing ResNet50 Model
+2026-11-27 18:55:38,135 - INFO - ResNet50 Model Created Successfully
+2026-11-27 18:55:38,136 - INFO - Loading ResNet50 checkpoint
+2026-11-27 18:55:38,273 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 18:55:38,283 - INFO - ResNet50 model loaded successfully
+2026-11-27 18:55:38,283 - INFO - Starting ResNet50 prediction
+2026-11-27 18:55:38,390 - INFO - Prediction completed: waffles
+2026-11-27 19:00:10,054 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:00:10,054 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:00:10,065 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:00:10,121 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:00:10,121 - INFO - Initiating Food Image Prediction
+2026-11-27 19:00:10,182 - INFO - Food Image Prediction Completed
+2026-11-27 19:00:36,655 - INFO - Loading ResNet50 model
+2026-11-27 19:00:36,655 - INFO - Initializing ResNet50 Model
+2026-11-27 19:00:37,156 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:00:37,157 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:00:37,304 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:00:37,317 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:00:37,318 - INFO - Starting ResNet50 prediction
+2026-11-27 19:00:37,682 - INFO - Prediction completed: waffles
+2026-11-27 19:02:42,533 - INFO - Loading ResNet50 model
+2026-11-27 19:02:42,533 - INFO - Initializing ResNet50 Model
+2026-11-27 19:02:43,001 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:02:43,001 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:02:43,097 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:02:43,101 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:02:43,102 - INFO - Starting ResNet50 prediction
+2026-11-27 19:02:43,218 - INFO - Prediction completed: waffles
+2026-11-27 19:02:43,219 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:02:43,219 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:02:43,230 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:02:43,244 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:02:43,245 - INFO - Initiating Food Image Prediction
+2026-11-27 19:02:43,295 - INFO - Food Image Prediction Completed
+2026-11-27 19:03:12,503 - INFO - Loading ResNet50 model
+2026-11-27 19:03:12,503 - INFO - Initializing ResNet50 Model
+2026-11-27 19:03:13,005 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:03:13,006 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:03:13,151 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:03:13,168 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:03:13,169 - INFO - Starting ResNet50 prediction
+2026-11-27 19:03:13,260 - INFO - Prediction completed: waffles
+2026-11-27 19:03:13,261 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:03:13,261 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:03:13,269 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:03:13,281 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:03:13,281 - INFO - Initiating Food Image Prediction
+2026-11-27 19:03:13,326 - INFO - Food Image Prediction Completed
+2026-11-27 19:04:02,658 - INFO - Loading ResNet50 model
+2026-11-27 19:04:02,659 - INFO - Initializing ResNet50 Model
+2026-11-27 19:04:03,189 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:04:03,189 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:04:03,310 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:04:03,318 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:04:03,318 - INFO - Starting ResNet50 prediction
+2026-11-27 19:04:03,417 - INFO - Prediction completed: waffles
+2026-11-27 19:04:03,418 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:04:03,418 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:04:03,427 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:04:03,439 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:04:03,440 - INFO - Initiating Food Image Prediction
+2026-11-27 19:04:03,486 - INFO - Food Image Prediction Completed
+2026-11-27 19:04:37,156 - INFO - Loading ResNet50 model
+2026-11-27 19:04:37,156 - INFO - Initializing ResNet50 Model
+2026-11-27 19:04:37,604 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:04:37,604 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:04:37,721 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:04:37,730 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:04:37,730 - INFO - Starting ResNet50 prediction
+2026-11-27 19:04:37,827 - INFO - Prediction completed: ice_cream
+2026-11-27 19:04:37,827 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:04:37,828 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:04:37,839 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:04:37,852 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:04:37,852 - INFO - Initiating Food Image Prediction
+2026-11-27 19:04:37,895 - INFO - Food Image Prediction Completed
+2026-11-27 19:40:28,692 - INFO - Loading ResNet50 model
+2026-11-27 19:40:28,693 - INFO - Initializing ResNet50 Model
+2026-11-27 19:40:29,087 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:40:29,087 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:40:29,199 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:40:29,206 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:40:29,207 - INFO - Starting ResNet50 prediction
+2026-11-27 19:40:29,395 - INFO - Prediction completed: ice_cream
+2026-11-27 19:40:29,395 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:40:29,396 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:40:29,408 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:40:29,423 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:40:29,423 - INFO - Initiating Food Image Prediction
+2026-11-27 19:40:29,484 - INFO - Food Image Prediction Completed
+2026-11-27 19:40:42,109 - INFO - Loading ResNet50 model
+2026-11-27 19:40:42,110 - INFO - Initializing ResNet50 Model
+2026-11-27 19:40:42,501 - INFO - ResNet50 Model Created Successfully
+2026-11-27 19:40:42,501 - INFO - Loading ResNet50 checkpoint
+2026-11-27 19:40:42,595 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-27 19:40:42,602 - INFO - ResNet50 model loaded successfully
+2026-11-27 19:40:42,603 - INFO - Starting ResNet50 prediction
+2026-11-27 19:40:42,719 - INFO - Prediction completed: ice_cream
+2026-11-27 19:40:42,719 - INFO - Loading CustomCNN V2 Model
+2026-11-27 19:40:42,719 - INFO - Initiating CNN V2 Model Architecture
+2026-11-27 19:40:42,729 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-27 19:40:42,742 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-27 19:40:42,742 - INFO - Initiating Food Image Prediction
+2026-11-27 19:40:42,785 - INFO - Food Image Prediction Completed

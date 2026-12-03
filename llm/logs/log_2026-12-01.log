@@ -1,0 +1,114 @@
+2026-12-01 20:24:44,042 - INFO - Initializing RecipeGeneration
+2026-12-01 20:24:44,911 - INFO - RecipeGeneration initialized successfully
+2026-12-01 20:52:35,700 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 20:52:35,999 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:34:59,975 - INFO - Initializing RecipeGeneration
+2026-12-01 22:35:00,516 - INFO - RecipeGeneration initialized successfully
+2026-12-01 22:35:08,935 - INFO - Crearting Postgres Connection Pool
+2026-12-01 22:35:08,938 - INFO - PostgreSQL connection pool created successfully
+2026-12-01 22:35:08,947 - INFO - Initialising Postgres Checkpointer
+2026-12-01 22:35:09,146 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-01 22:37:57,150 - ERROR - Error validating uploaded image
+Traceback (most recent call last):
+  File "C:\Users\JITESH\AppData\Local\Temp\ipykernel_3064\3590616951.py", line 200, in image_validation_node
+    result = vision_service.validate_food_image(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'VisionService' object has no attribute 'validate_food_image'. Did you mean: 'analyze_food_image'?
+2026-12-01 22:40:47,109 - INFO - Initializing RecipeGeneration
+2026-12-01 22:40:47,609 - INFO - RecipeGeneration initialized successfully
+2026-12-01 22:41:00,777 - INFO - Crearting Postgres Connection Pool
+2026-12-01 22:41:00,781 - INFO - PostgreSQL connection pool created successfully
+2026-12-01 22:41:00,784 - INFO - Initialising Postgres Checkpointer
+2026-12-01 22:41:00,883 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-01 22:41:05,488 - ERROR - Error validating uploaded image
+Traceback (most recent call last):
+  File "C:\Users\JITESH\AppData\Local\Temp\ipykernel_26144\3590616951.py", line 200, in image_validation_node
+    result = vision_service.validate_food_image(
+        image_path=image_path
+    )
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 57, in validate_food_image
+    image_data_url = self.encode_image(image_path)
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 41, in encode_image
+    raise FileNotFoundError(f"Image not found: {image_path}")
+FileNotFoundError: Image not found: test_images\pizza.jpg
+2026-12-01 22:41:16,624 - ERROR - Error validating uploaded image
+Traceback (most recent call last):
+  File "C:\Users\JITESH\AppData\Local\Temp\ipykernel_26144\3590616951.py", line 200, in image_validation_node
+    result = vision_service.validate_food_image(
+        image_path=image_path
+    )
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 57, in validate_food_image
+    image_data_url = self.encode_image(image_path)
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 41, in encode_image
+    raise FileNotFoundError(f"Image not found: {image_path}")
+FileNotFoundError: Image not found: test_images\pizza.jpeg
+2026-12-01 22:44:26,322 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:44:26,333 - INFO - Image validation result: True
+2026-12-01 22:44:26,337 - INFO - Loading ResNet50 model
+2026-12-01 22:44:26,338 - INFO - Initializing ResNet50 Model
+2026-12-01 22:44:26,950 - INFO - ResNet50 Model Created Successfully
+2026-12-01 22:44:26,950 - INFO - Loading ResNet50 checkpoint
+2026-12-01 22:44:27,087 - INFO - ResNet50 checkpoint loaded successfully
+2026-12-01 22:44:27,099 - INFO - ResNet50 model loaded successfully
+2026-12-01 22:44:27,099 - INFO - Starting ResNet50 prediction
+2026-12-01 22:44:27,359 - INFO - Prediction completed: pizza
+2026-12-01 22:44:27,359 - INFO - Food prediction completed: pizza
+2026-12-01 22:44:27,851 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:44:27,852 - INFO - Food vision analysis completed
+2026-12-01 22:44:27,853 - INFO - Starting recipe generation
+2026-12-01 22:44:32,324 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:44:32,330 - INFO - Recipe generated successfully
+2026-12-01 22:44:32,330 - INFO - Recipe generated successfully
+2026-12-01 22:44:32,332 - INFO - Retrieving nutrition information for: pizza
+2026-12-01 22:44:32,332 - INFO - Creating nutrition retriever
+2026-12-01 22:44:32,332 - INFO - Initializing Pinecone vector store
+2026-12-01 22:44:32,333 - INFO - Initializing Hugging Face embeddings
+2026-12-01 22:45:40,956 - INFO - No device provided, using cpu
+2026-12-01 22:45:41,335 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-01 22:45:41,584 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-01 22:45:41,629 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-01 22:45:42,608 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-01 22:45:42,841 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-01 22:45:43,277 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-01 22:45:43,284 - INFO - Hugging Face embeddings initialized successfully
+2026-12-01 22:45:45,497 - INFO - Pinecone vector store initialized successfully
+2026-12-01 22:45:45,498 - INFO - Nutrition retriever created successfully
+2026-12-01 22:45:48,510 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:45:48,512 - INFO - Nutrition information generated successfully
+2026-12-01 22:45:48,513 - INFO - Nutritonal Values are generated successfully
+2026-12-01 22:45:48,515 - INFO - Final response prepared successfully
+2026-12-01 22:56:14,542 - ERROR - Error validating uploaded image
+Traceback (most recent call last):
+  File "C:\Users\JITESH\AppData\Local\Temp\ipykernel_26144\3590616951.py", line 200, in image_validation_node
+    result = vision_service.validate_food_image(
+        image_path=image_path
+    )
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 57, in validate_food_image
+    image_data_url = self.encode_image(image_path)
+  File "c:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\vision_service.py", line 41, in encode_image
+    raise FileNotFoundError(f"Image not found: {image_path}")
+FileNotFoundError: Image not found: test_images\dog.jpeg
+2026-12-01 22:56:25,881 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:56:25,886 - INFO - Image validation result: False
+2026-12-01 22:56:25,887 - INFO - Rejecting off-topic request
+2026-12-01 22:57:54,727 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 22:57:54,732 - INFO - Image validation result: False
+2026-12-01 22:57:54,734 - INFO - Rejecting off-topic request
+2026-12-01 23:00:24,301 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:00:24,305 - INFO - Image validation result: True
+2026-12-01 23:00:24,307 - INFO - Starting ResNet50 prediction
+2026-12-01 23:00:24,498 - INFO - Prediction completed: pizza
+2026-12-01 23:00:24,499 - INFO - Food prediction completed: pizza
+2026-12-01 23:00:25,138 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:00:25,142 - INFO - Food vision analysis completed
+2026-12-01 23:00:25,146 - INFO - Starting recipe generation
+2026-12-01 23:00:26,555 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:00:26,559 - INFO - Recipe generated successfully
+2026-12-01 23:00:26,559 - INFO - Recipe generated successfully
+2026-12-01 23:00:26,562 - INFO - Retrieving nutrition information for: pizza
+2026-12-01 23:00:26,565 - INFO - Creating nutrition retriever
+2026-12-01 23:00:26,567 - INFO - Nutrition retriever created successfully
+2026-12-01 23:00:29,498 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 23:00:29,502 - INFO - Nutrition information generated successfully
+2026-12-01 23:00:29,502 - INFO - Nutritonal Values are generated successfully
+2026-12-01 23:00:29,505 - INFO - Final response prepared successfully

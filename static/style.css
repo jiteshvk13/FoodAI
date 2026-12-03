@@ -1,0 +1,766 @@
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #176b45;
+    --primary-dark: #105536;
+    --light-green: #eaf4ed;
+    --text-muted: #788579;
+    --border: #e5ebe5;
+    --background: #f7f9f6;
+    --white: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: #1f2937;
+    overflow-x: hidden;
+}
+
+
+/* =========================================
+   2. MAIN LAYOUT
+========================================= */
+
+.app {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* =========================================
+   3. SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    padding: 28px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 45px;
+}
+
+.logo span {
+    color: #263b30;
+}
+
+.nav-title {
+    font-size: 11px;
+    color: #9aa59b;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-bottom: 8px;
+}
+
+.nav-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    padding: 13px 14px;
+    border-radius: 9px;
+    color: #68756b;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background: var(--light-green);
+    color: var(--primary);
+}
+
+.sidebar-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 20px;
+    right: 20px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+
+/* =========================================
+   4. MAIN CONTENT
+========================================= */
+
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-width: 0;
+    padding: 35px 45px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h2 {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background: var(--light-green);
+    color: var(--primary);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   5. HERO SECTION
+========================================= */
+
+.hero {
+    background: linear-gradient(120deg, #e9f4eb, #f6faf4);
+    border: 1px solid #dcebdd;
+    border-radius: 18px;
+    padding: 38px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    color: #203c2d;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #68776b;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #d8eddd;
+    color: var(--primary);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+
+/* =========================================
+   6. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   7. DASHBOARD GRID
+========================================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.card {
+    min-width: 0;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card-description {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   8. IMAGE UPLOAD AREA
+========================================= */
+
+.upload-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 230px;
+
+    border: 2px dashed #cbdccf;
+    background: #fbfdfb;
+    border-radius: 12px;
+
+    padding: 30px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.upload-area:hover {
+    border-color: var(--primary);
+    background: #f4faf5;
+}
+
+.upload-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.upload-area h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.upload-area p {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.upload-area input {
+    display: none;
+}
+
+.preview-image {
+    display: none;
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 18px auto 0;
+}
+
+
+/* =========================================
+   9. FORM CONTROLS
+========================================= */
+
+.form-group {
+    margin-top: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+select:focus {
+    border-color: var(--primary);
+}
+
+.primary-btn {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 9px;
+    margin-top: 22px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+}
+
+.primary-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   10. FEATURE CARDS
+========================================= */
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feature {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+}
+
+.feature-icon {
+    width: 38px;
+    height: 38px;
+    background: var(--light-green);
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    font-size: 17px;
+}
+
+.feature h4 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.feature p {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   11. RESULTS SECTION
+========================================= */
+
+.result-section {
+    display: none;
+    margin-top: 30px;
+}
+
+.result-content {
+    background: #f5faf5;
+    border: 1px solid #dcebdd;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   12. STATUS MESSAGES
+========================================= */
+
+.status {
+    font-size: 12px;
+    margin-top: 15px;
+    color: var(--primary);
+}
+
+.error {
+    color: #c0392b;
+}
+
+
+/* =========================================
+   13. CHAT SECTION
+========================================= */
+
+.chat-section {
+    margin-top: 35px;
+}
+
+.chat-box {
+    height: 350px;
+    overflow-y: auto;
+    padding: 20px;
+    background: #fafcfa;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chat-message {
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 85%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user-message {
+    background: var(--light-green);
+    margin-left: auto;
+}
+
+.ai-message {
+    background: var(--white);
+    border: 1px solid var(--border);
+    margin-right: auto;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.chat-input input:focus {
+    border-color: var(--primary);
+}
+
+.chat-input button {
+    padding: 0 22px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.chat-input button:hover {
+    background: var(--primary-dark);
+}
+
+.chat-input button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   14. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .main-content {
+        padding: 30px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 200px;
+        min-width: 200px;
+    }
+
+    .main-content {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 18px;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .topbar {
+        margin-bottom: 22px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .chat-box {
+        height: 300px;
+    }
+
+    .chat-message {
+        max-width: 95%;
+    }
+
+    .chat-input {
+        gap: 7px;
+    }
+
+    .chat-input button {
+        padding: 0 15px;
+    }
+
+}
+
+
+/* =========================================
+   15. MARKDOWN CONTENT
+   ========================================= */
+
+/* Markdown should flow naturally instead of preserving raw whitespace. */
+.result-content,
+.chat-message {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.result-content>*+*,
+.chat-message>*+* {
+    margin-top: 12px;
+}
+
+.result-content h1,
+.result-content h2,
+.result-content h3,
+.result-content h4,
+.chat-message h1,
+.chat-message h2,
+.chat-message h3,
+.chat-message h4 {
+    color: #203c2d;
+    line-height: 1.4;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 9px;
+}
+
+.result-content h1,
+.chat-message h1 {
+    font-size: 21px;
+}
+
+.result-content h2,
+.chat-message h2 {
+    font-size: 18px;
+}
+
+.result-content h3,
+.chat-message h3 {
+    font-size: 15px;
+}
+
+.result-content h4,
+.chat-message h4 {
+    font-size: 14px;
+}
+
+.result-content p,
+.chat-message p {
+    margin: 9px 0;
+    line-height: 1.8;
+}
+
+.result-content ul,
+.result-content ol,
+.chat-message ul,
+.chat-message ol {
+    margin: 10px 0 12px 22px;
+    padding-left: 4px;
+}
+
+.result-content li,
+.chat-message li {
+    margin: 6px 0;
+    padding-left: 3px;
+    line-height: 1.7;
+}
+
+.result-content strong,
+.chat-message strong {
+    color: #203c2d;
+    font-weight: 700;
+}
+
+.result-content em,
+.chat-message em {
+    font-style: italic;
+}
+
+.result-content a,
+.chat-message a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.result-content blockquote,
+.chat-message blockquote {
+    margin: 12px 0;
+    padding: 10px 14px;
+    border-left: 3px solid var(--primary);
+    background: #eef6ef;
+    color: #526257;
+    border-radius: 0 7px 7px 0;
+}
+
+.result-content code,
+.chat-message code {
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: #e9eee9;
+    color: #254b35;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.92em;
+}
+
+.result-content pre,
+.chat-message pre {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 12px 0;
+    padding: 14px;
+    border-radius: 8px;
+    background: #1f2937;
+    color: #f9fafb;
+    line-height: 1.6;
+}
+
+.result-content pre code,
+.chat-message pre code {
+    padding: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 12px;
+}
+
+.result-content hr,
+.chat-message hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 16px 0;
+}
+
+.result-content table,
+.chat-message table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 12px;
+}
+
+.result-content th,
+.result-content td,
+.chat-message th,
+.chat-message td {
+    padding: 9px 11px;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.result-content th,
+.chat-message th {
+    background: #eaf4ed;
+    color: #203c2d;
+    font-weight: 700;
+}
+
+.result-content img,
+.chat-message img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}

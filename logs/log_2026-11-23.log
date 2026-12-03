@@ -1,0 +1,35 @@
+2026-11-23 18:21:41,154 - INFO - Initiating Data Preprocessing
+2026-11-23 18:21:41,154 - INFO - Initiated DataLoaders
+2026-11-23 18:21:41,154 - INFO - Initiated Dataset Loading
+2026-11-23 18:21:41,155 - INFO - Initiated Train and Test Transform
+2026-11-23 18:21:41,155 - INFO - Completed Train and Test Transform
+2026-11-23 18:21:41,176 - INFO - Dataset Loading Completed Successfully
+2026-11-23 18:21:41,177 - INFO - DataLoader Completed Successfully
+2026-11-23 18:21:41,177 - INFO - Data Preprocessing Completed Successfully
+2026-11-23 18:21:48,630 - INFO - Initiating Data Preprocessing
+2026-11-23 18:21:48,659 - INFO - Initiated DataLoaders
+2026-11-23 18:21:48,660 - INFO - Initiated Dataset Loading
+2026-11-23 18:21:48,660 - INFO - Initiated Train and Test Transform
+2026-11-23 18:21:48,661 - INFO - Completed Train and Test Transform
+2026-11-23 18:21:48,698 - INFO - Dataset Loading Completed Successfully
+2026-11-23 18:21:48,699 - INFO - DataLoader Completed Successfully
+2026-11-23 18:21:48,699 - INFO - Data Preprocessing Completed Successfully
+2026-11-23 18:23:37,948 - INFO - Initiating Data Preprocessing
+2026-11-23 18:23:37,948 - INFO - Initiated DataLoaders
+2026-11-23 18:23:37,948 - INFO - Initiated Dataset Loading
+2026-11-23 18:23:37,949 - INFO - Initiated Train and Test Transform
+2026-11-23 18:23:37,949 - INFO - Completed Train and Test Transform
+2026-11-23 18:23:37,968 - INFO - Dataset Loading Completed Successfully
+2026-11-23 18:23:37,969 - INFO - DataLoader Completed Successfully
+2026-11-23 18:23:37,969 - INFO - Data Preprocessing Completed Successfully
+2026-11-23 18:26:10,020 - INFO - Initiating Data Preprocessing
+2026-11-23 18:26:10,020 - INFO - Initiated DataLoaders
+2026-11-23 18:26:10,020 - INFO - Initiated Dataset Loading
+2026-11-23 18:26:10,020 - INFO - Initiated Train and Test Transform
+2026-11-23 18:26:10,021 - INFO - Completed Train and Test Transform
+2026-11-23 18:26:10,041 - INFO - Dataset Loading Completed Successfully
+2026-11-23 18:26:10,041 - INFO - DataLoader Completed Successfully
+2026-11-23 18:26:10,041 - INFO - Data Preprocessing Completed Successfully
+2026-11-23 18:26:26,085 - INFO - Initiating CNN Model Architecture
+2026-11-23 18:26:26,110 - INFO - CNN Model Architecture Created Successfully
+2026-11-23 18:26:26,110 - INFO - Initiating Forward Propagation

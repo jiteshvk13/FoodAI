@@ -1,0 +1,290 @@
+2026-12-03 18:20:29,697 - INFO - Initializing RecipeGeneration
+2026-12-03 18:20:30,219 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:20:30,742 - INFO - Compile the Graph Started
+2026-12-03 18:20:30,744 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:20:30,746 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:20:30,748 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:20:30,955 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:20:30,962 - INFO - Graph Compiled Succesfully
+2026-12-03 18:20:52,618 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:20:52,640 - INFO - Image validation result: False
+2026-12-03 18:20:52,642 - INFO - Rejecting off-topic request
+2026-12-03 18:21:04,103 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:21:04,106 - INFO - Image validation result: True
+2026-12-03 18:21:04,108 - INFO - Loading ResNet50 model
+2026-12-03 18:21:04,109 - INFO - Initializing ResNet50 Model
+2026-12-03 18:21:05,013 - INFO - ResNet50 Model Created Successfully
+2026-12-03 18:21:05,014 - INFO - Loading ResNet50 checkpoint
+2026-12-03 18:21:05,233 - INFO - ResNet50 checkpoint loaded successfully
+2026-12-03 18:21:05,249 - INFO - ResNet50 model loaded successfully
+2026-12-03 18:21:05,249 - INFO - Starting ResNet50 prediction
+2026-12-03 18:21:05,585 - INFO - Prediction completed: french_fries
+2026-12-03 18:21:05,586 - INFO - Food prediction completed: french_fries
+2026-12-03 18:21:05,651 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 18:21:05,652 - INFO - Retrying request to /openai/v1/chat/completions in 18.000000 seconds
+2026-12-03 18:21:24,235 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:21:24,236 - INFO - Food vision analysis completed
+2026-12-03 18:21:24,238 - INFO - Starting recipe generation
+2026-12-03 18:21:24,322 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 18:21:24,322 - INFO - Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2026-12-03 18:21:31,703 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:21:31,705 - INFO - Recipe generated successfully
+2026-12-03 18:21:31,705 - INFO - Recipe generated successfully
+2026-12-03 18:21:31,706 - INFO - Retrieving nutrition information for: french_fries
+2026-12-03 18:21:31,707 - INFO - Creating nutrition retriever
+2026-12-03 18:21:31,707 - INFO - Initializing Pinecone vector store
+2026-12-03 18:21:31,707 - INFO - Initializing Hugging Face embeddings
+2026-12-03 18:22:32,812 - INFO - No device provided, using cpu
+2026-12-03 18:22:33,715 - INFO - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-03 18:22:33,969 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-03 18:22:34,023 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-03 18:22:35,605 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-03 18:22:35,866 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-03 18:22:36,280 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-03 18:22:36,281 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-03 18:22:36,286 - INFO - Hugging Face embeddings initialized successfully
+2026-12-03 18:22:38,807 - INFO - Pinecone vector store initialized successfully
+2026-12-03 18:22:38,807 - INFO - Nutrition retriever created successfully
+2026-12-03 18:22:42,490 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:22:42,492 - INFO - Nutrition information generated successfully
+2026-12-03 18:22:42,492 - INFO - Nutritonal Values are generated successfully
+2026-12-03 18:22:42,494 - INFO - Final response prepared successfully
+2026-12-03 18:23:29,352 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:23:29,355 - INFO - Food domain validation result: True
+2026-12-03 18:23:29,357 - INFO - Generating food-related response
+2026-12-03 18:23:29,571 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:23:29,573 - INFO - Food chat response generated successfully
+2026-12-03 18:28:51,569 - INFO - Initializing RecipeGeneration
+2026-12-03 18:28:52,769 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:28:54,004 - INFO - Compile the Graph Started
+2026-12-03 18:28:54,010 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:28:54,012 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:28:54,012 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:28:54,138 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:28:54,159 - INFO - Graph Compiled Succesfully
+2026-12-03 18:29:13,307 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:29:13,323 - INFO - Food domain validation result: False
+2026-12-03 18:29:13,325 - INFO - Rejecting off-topic request
+2026-12-03 18:29:32,787 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:29:32,789 - INFO - Food domain validation result: False
+2026-12-03 18:29:32,790 - INFO - Rejecting off-topic request
+2026-12-03 18:37:00,829 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:37:00,832 - INFO - Food domain validation result: True
+2026-12-03 18:37:00,833 - INFO - Generating food-related response
+2026-12-03 18:37:01,115 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:37:01,117 - INFO - Food chat response generated successfully
+2026-12-03 18:37:16,473 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:37:16,475 - INFO - Food domain validation result: True
+2026-12-03 18:37:16,476 - INFO - Generating food-related response
+2026-12-03 18:37:16,708 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:37:16,710 - INFO - Food chat response generated successfully
+2026-12-03 18:39:46,556 - INFO - Initializing RecipeGeneration
+2026-12-03 18:39:47,086 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:39:47,610 - INFO - Compile the Graph Started
+2026-12-03 18:39:47,613 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:39:47,615 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:39:47,616 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:39:47,761 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:39:47,768 - INFO - Graph Compiled Succesfully
+2026-12-03 18:40:22,267 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:40:22,288 - INFO - Food domain validation result: True
+2026-12-03 18:40:22,290 - INFO - Generating food-related response
+2026-12-03 18:40:22,528 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:40:22,530 - INFO - Food chat response generated successfully
+2026-12-03 18:43:13,577 - INFO - Initializing RecipeGeneration
+2026-12-03 18:43:14,103 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:43:14,637 - INFO - Compile the Graph Started
+2026-12-03 18:43:14,640 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:43:14,642 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:43:14,643 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:43:14,779 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:43:14,790 - INFO - Graph Compiled Succesfully
+2026-12-03 18:43:58,347 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:43:58,366 - INFO - Food domain validation result: True
+2026-12-03 18:43:58,368 - INFO - Generating food-related response
+2026-12-03 18:43:58,955 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:43:58,957 - INFO - Food chat response generated successfully
+2026-12-03 18:44:30,884 - INFO - Initializing RecipeGeneration
+2026-12-03 18:44:32,124 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:44:33,352 - INFO - Compile the Graph Started
+2026-12-03 18:44:33,357 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:44:33,360 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:44:33,360 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:44:33,486 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:44:33,505 - INFO - Graph Compiled Succesfully
+2026-12-03 18:45:56,042 - INFO - Initializing RecipeGeneration
+2026-12-03 18:45:57,275 - INFO - RecipeGeneration initialized successfully
+2026-12-03 18:45:58,531 - INFO - Compile the Graph Started
+2026-12-03 18:45:58,536 - INFO - Crearting Postgres Connection Pool
+2026-12-03 18:45:58,539 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 18:45:58,539 - INFO - Initialising Postgres Checkpointer
+2026-12-03 18:45:58,650 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 18:45:58,671 - INFO - Graph Compiled Succesfully
+2026-12-03 18:45:59,321 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-03 18:45:59,322 - ERROR - Error in food guardrail
+Traceback (most recent call last):
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\workflow.py", line 250, in guardrail_node
+    is_food_related = check_food_domain(
+        user_message=user_message, chat_history=chat_history
+    )
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\workflow.py", line 113, in check_food_domain
+    result = guardrail_classifier.invoke(prompt)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3479, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 6007, in invoke
+    return self.bound.invoke(
+           ~~~~~~~~~~~~~~~~~^
+        input,
+        ^^^^^^
+        self._merge_configs(config),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **{**self.kwargs, **kwargs},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 540, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 699, in _generate
+    _handle_groq_invalid_request(e)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 134, in _handle_groq_invalid_request
+    raise e
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langchain_groq\chat_models.py", line 697, in _generate
+    response = self.client.create(messages=message_dicts, **params)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 466, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<45 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': "tool call validation failed: attempted to call tool 'AIAssistant' which was not in request.tools", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '<tool_call>\n<function=AIAssistant>\n<parameter=tool_name>\nFoodGuardrailOutput\n</parameter>\n<parameter=is_food_related>\ntrue\n</parameter>\n</function>\n</tool_call>'}}
+2026-12-03 18:46:13,768 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:46:13,786 - INFO - Food domain validation result: True
+2026-12-03 18:46:13,787 - INFO - Generating food-related response
+2026-12-03 18:46:16,026 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:46:16,029 - INFO - Food chat response generated successfully
+2026-12-03 18:47:19,976 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 18:47:19,979 - INFO - Food domain validation result: False
+2026-12-03 18:47:19,980 - INFO - Rejecting off-topic request
+2026-12-03 19:16:01,600 - INFO - Initializing RecipeGeneration
+2026-12-03 19:16:02,235 - INFO - RecipeGeneration initialized successfully
+2026-12-03 19:16:03,204 - INFO - Compile the Graph Started
+2026-12-03 19:16:03,207 - INFO - Crearting Postgres Connection Pool
+2026-12-03 19:16:03,209 - INFO - PostgreSQL connection pool created successfully
+2026-12-03 19:16:03,211 - INFO - Initialising Postgres Checkpointer
+2026-12-03 19:16:03,389 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-03 19:16:03,402 - INFO - Graph Compiled Succesfully
+2026-12-03 19:16:03,425 - INFO - Loading FoodAI models...
+2026-12-03 19:16:03,425 - INFO - Loading CustomCNN V2 Model
+2026-12-03 19:16:03,426 - INFO - Initiating CNN V2 Model Architecture
+2026-12-03 19:16:03,455 - INFO - CNN V2 Model Architecture Created Successfully
+2026-12-03 19:16:03,555 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-12-03 19:16:03,557 - INFO - Loading ResNet50 model
+2026-12-03 19:16:03,557 - INFO - Initializing ResNet50 Model
+2026-12-03 19:16:04,051 - INFO - ResNet50 Model Created Successfully
+2026-12-03 19:16:04,052 - INFO - Loading ResNet50 checkpoint
+2026-12-03 19:16:04,166 - INFO - ResNet50 checkpoint loaded successfully
+2026-12-03 19:16:04,176 - INFO - ResNet50 model loaded successfully
+2026-12-03 19:16:04,176 - INFO - Both FoodAI models loaded successfully
+2026-12-03 19:16:21,947 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:16:21,971 - INFO - Image validation result: True
+2026-12-03 19:16:21,974 - INFO - Loading CustomCNN V2 Model
+2026-12-03 19:16:21,975 - INFO - Initiating CNN V2 Model Architecture
+2026-12-03 19:16:22,008 - INFO - CNN V2 Model Architecture Created Successfully
+2026-12-03 19:16:22,047 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-12-03 19:16:22,047 - INFO - Initiating Food Image Prediction
+2026-12-03 19:16:22,276 - INFO - Food Image Prediction Completed
+2026-12-03 19:16:22,276 - INFO - Food prediction completed: french_fries
+2026-12-03 19:16:22,998 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:16:23,001 - INFO - Food vision analysis completed
+2026-12-03 19:16:23,003 - INFO - Starting recipe generation
+2026-12-03 19:16:23,095 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 19:16:23,096 - INFO - Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2026-12-03 19:16:31,600 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:16:31,602 - INFO - Recipe generated successfully
+2026-12-03 19:16:31,603 - INFO - Recipe generated successfully
+2026-12-03 19:16:31,605 - INFO - Retrieving nutrition information for: french_fries
+2026-12-03 19:16:31,606 - INFO - Creating nutrition retriever
+2026-12-03 19:16:31,606 - INFO - Initializing Pinecone vector store
+2026-12-03 19:16:31,607 - INFO - Initializing Hugging Face embeddings
+2026-12-03 19:16:48,905 - INFO - No device provided, using cpu
+2026-12-03 19:16:49,344 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-03 19:16:49,360 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-03 19:16:51,158 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-03 19:16:51,465 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-03 19:16:51,977 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-03 19:16:51,986 - INFO - Hugging Face embeddings initialized successfully
+2026-12-03 19:16:54,868 - INFO - Pinecone vector store initialized successfully
+2026-12-03 19:16:54,868 - INFO - Nutrition retriever created successfully
+2026-12-03 19:17:00,272 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:17:00,274 - INFO - Nutrition information generated successfully
+2026-12-03 19:17:00,275 - INFO - Nutritonal Values are generated successfully
+2026-12-03 19:17:00,278 - INFO - Final response prepared successfully
+2026-12-03 19:17:17,066 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:17:17,069 - INFO - Image validation result: True
+2026-12-03 19:17:17,073 - INFO - Loading ResNet50 model
+2026-12-03 19:17:17,075 - INFO - Initializing ResNet50 Model
+2026-12-03 19:17:18,122 - INFO - ResNet50 Model Created Successfully
+2026-12-03 19:17:18,123 - INFO - Loading ResNet50 checkpoint
+2026-12-03 19:17:18,370 - INFO - ResNet50 checkpoint loaded successfully
+2026-12-03 19:17:18,386 - INFO - ResNet50 model loaded successfully
+2026-12-03 19:17:18,387 - INFO - Starting ResNet50 prediction
+2026-12-03 19:17:18,785 - INFO - Prediction completed: ice_cream
+2026-12-03 19:17:18,786 - INFO - Food prediction completed: ice_cream
+2026-12-03 19:17:18,858 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 19:17:18,859 - INFO - Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-12-03 19:17:23,969 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 19:17:23,970 - INFO - Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-03 19:17:27,612 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:17:27,615 - INFO - Food vision analysis completed
+2026-12-03 19:17:27,617 - INFO - Retrieving nutrition information for: ice_cream
+2026-12-03 19:17:27,618 - INFO - Creating nutrition retriever
+2026-12-03 19:17:27,619 - INFO - Nutrition retriever created successfully
+2026-12-03 19:17:29,847 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 19:17:29,849 - INFO - Retrying request to /openai/v1/chat/completions in 7.000000 seconds
+2026-12-03 19:17:37,301 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:17:37,303 - INFO - Nutrition information generated successfully
+2026-12-03 19:17:37,303 - INFO - Nutritonal Values are generated successfully
+2026-12-03 19:17:37,305 - INFO - Final response prepared successfully
+2026-12-03 19:18:07,139 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:18:07,142 - INFO - Food domain validation result: True
+2026-12-03 19:18:07,144 - INFO - Generating food-related response
+2026-12-03 19:18:07,233 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-03 19:18:07,234 - INFO - Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2026-12-03 19:18:15,536 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-03 19:18:15,539 - INFO - Food chat response generated successfully
+2026-12-03 20:25:37,814 - INFO - FoodAI application shutting down

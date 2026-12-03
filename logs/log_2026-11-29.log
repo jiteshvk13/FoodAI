@@ -1,0 +1,14 @@
+2026-11-29 19:44:49,245 - INFO - Loading ResNet50 model
+2026-11-29 19:44:49,245 - INFO - Initializing ResNet50 Model
+2026-11-29 19:44:50,004 - INFO - ResNet50 Model Created Successfully
+2026-11-29 19:44:50,005 - INFO - Loading ResNet50 checkpoint
+2026-11-29 19:44:50,165 - INFO - ResNet50 checkpoint loaded successfully
+2026-11-29 19:44:50,175 - INFO - ResNet50 model loaded successfully
+2026-11-29 19:44:50,175 - INFO - Starting ResNet50 prediction
+2026-11-29 19:44:50,400 - INFO - Prediction completed: ice_cream
+2026-11-29 19:44:50,401 - INFO - Loading CustomCNN V2 Model
+2026-11-29 19:44:50,401 - INFO - Initiating CNN V2 Model Architecture
+2026-11-29 19:44:50,410 - INFO - CNN V2 Model Architecture Created Successfully
+2026-11-29 19:44:50,441 - INFO - CustomCNN V2 Model Loaded Successfully
+2026-11-29 19:44:50,441 - INFO - Initiating Food Image Prediction
+2026-11-29 19:44:50,488 - INFO - Food Image Prediction Completed

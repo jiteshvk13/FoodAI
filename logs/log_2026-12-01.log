@@ -1,0 +1,209 @@
+2026-12-01 18:05:37,632 - INFO - Crearting Postgres Connection Pool
+2026-12-01 18:05:37,635 - INFO - PostgreSQL connection pool created successfully
+2026-12-01 18:05:37,645 - INFO - Initialising Postgres Checkpointer
+2026-12-01 18:05:38,019 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:38,023 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:38,024 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:38,120 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:38,143 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:39,234 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:39,238 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:39,241 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:39,344 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:39,362 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:41,213 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:41,370 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:41,416 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:41,428 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:41,614 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:45,079 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:45,462 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:45,550 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:45,731 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:46,069 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:52,724 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:53,556 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:53,845 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:54,233 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:05:54,894 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "localhost" (::1), port 5432 failed: fe_sendauth: no password supplied
+2026-12-01 18:06:07,654 - ERROR - Error initializing PostgreSQL checkpointer
+Traceback (most recent call last):
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\database.py", line 35, in get_checkpointer
+    checkpointer.setup()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\__init__.py", line 97, in setup
+    with self._cursor() as cur:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\__init__.py", line 485, in _cursor
+    with self.lock, _internal.get_connection(self.conn) as conn:
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\_internal.py", line 18, in get_connection
+    with conn.connection() as conn:
+         ~~~~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\psycopg_pool\pool.py", line 184, in connection
+    conn = self.getconn(timeout=timeout)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\psycopg_pool\pool.py", line 218, in getconn
+    raise PoolTimeout(
+        f"couldn't get a connection after {timeout:.2f} sec"
+    ) from None
+psycopg_pool.PoolTimeout: couldn't get a connection after 30.00 sec
+2026-12-01 18:07:54,309 - INFO - Crearting Postgres Connection Pool
+2026-12-01 18:07:54,313 - INFO - PostgreSQL connection pool created successfully
+2026-12-01 18:07:54,313 - INFO - Initialising Postgres Checkpointer
+2026-12-01 18:07:54,521 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:54,526 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:54,537 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:54,674 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:54,681 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:55,688 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:55,733 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:55,852 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:55,902 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:55,981 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:57,796 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:57,977 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:58,021 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:58,369 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:07:58,370 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:01,661 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:02,063 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:02,080 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:02,911 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:02,941 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:09,075 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:09,936 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:10,139 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:11,888 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:11,944 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:23,735 - WARNING - error connecting in 'pool-1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  database "food_ai" does not exist
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  database "food_ai" does not exist
+2026-12-01 18:08:24,332 - ERROR - Error initializing PostgreSQL checkpointer
+Traceback (most recent call last):
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\llm\database.py", line 35, in get_checkpointer
+    checkpointer.setup()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\__init__.py", line 97, in setup
+    with self._cursor() as cur:
+         ~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\__init__.py", line 485, in _cursor
+    with self.lock, _internal.get_connection(self.conn) as conn:
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\langgraph\checkpoint\postgres\_internal.py", line 18, in get_connection
+    with conn.connection() as conn:
+         ~~~~~~~~~~~~~~~^^
+  File "C:\Users\JITESH\anaconda3\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\psycopg_pool\pool.py", line 184, in connection
+    conn = self.getconn(timeout=timeout)
+  File "C:\Users\JITESH\Desktop\Mlops Tools Practise\food\.venv\Lib\site-packages\psycopg_pool\pool.py", line 218, in getconn
+    raise PoolTimeout(
+        f"couldn't get a connection after {timeout:.2f} sec"
+    ) from None
+psycopg_pool.PoolTimeout: couldn't get a connection after 30.00 sec
+2026-12-01 18:08:29,418 - WARNING - couldn't stop thread 'pool-1-worker-0' within 5.0 seconds
+2026-12-01 18:08:29,420 - WARNING - hint: you can try to call 'close()' explicitly or to use the pool as context manager
+2026-12-01 18:08:34,429 - WARNING - couldn't stop thread 'pool-1-worker-1' within 5.0 seconds
+2026-12-01 18:08:34,430 - WARNING - hint: you can try to call 'close()' explicitly or to use the pool as context manager
+2026-12-01 18:08:39,434 - WARNING - couldn't stop thread 'pool-1-worker-2' within 5.0 seconds
+2026-12-01 18:08:39,435 - WARNING - hint: you can try to call 'close()' explicitly or to use the pool as context manager
+2026-12-01 18:08:44,442 - WARNING - couldn't stop thread 'pool-1-scheduler' within 5.0 seconds
+2026-12-01 18:08:44,442 - WARNING - hint: you can try to call 'close()' explicitly or to use the pool as context manager
+2026-12-01 18:11:22,858 - INFO - Creating food_ai database
+2026-12-01 18:11:25,392 - INFO - Database food_ai created successfully
+2026-12-01 18:11:25,393 - INFO - Crearting Postgres Connection Pool
+2026-12-01 18:11:25,395 - INFO - PostgreSQL connection pool created successfully
+2026-12-01 18:11:25,396 - INFO - Initialising Postgres Checkpointer
+2026-12-01 18:11:25,832 - INFO - PostgreSQL checkpointer initialized successfully
+2026-12-01 18:35:56,513 - INFO - Generating food-related response
+2026-12-01 18:35:58,748 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 18:35:58,773 - INFO - Generating food-related response
+2026-12-01 18:35:59,157 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 18:53:26,546 - INFO - Generating food-related response
+2026-12-01 18:53:27,066 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

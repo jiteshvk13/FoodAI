@@ -9,6 +9,9 @@ wheels/
 # Virtual environments
 .venv
 
+# Logs
+logs/
+*.log
 
 .env
 __pycache__/
@@ -16,7 +19,6 @@ __pycache__/
 .venv/
 venv/
 artifacts/data/
-artifacts/models/
 artifacts/uploads/
 mlruns/
 .pytest_cache/

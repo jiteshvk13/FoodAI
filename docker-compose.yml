@@ -33,6 +33,9 @@ services:
     env_file:
       - .env
 
+    volumes:
+      - ./artifacts/models:/app/artifacts/models
+
     depends_on:
       postgres:
         condition: service_healthy

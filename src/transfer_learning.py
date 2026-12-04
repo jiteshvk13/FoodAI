@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-from torchvision.models import resnet50, ResNet50_Weights
+from torchvision.models import resnet50
 
 from src.logger import get_logger
 from src.exception import CustomException
@@ -25,7 +25,7 @@ class ResNet50Model(nn.Module):
     def build_model(self):
         try:
             logger.info("Initializing ResNet50 Model")
-            self.model = resnet50(weights=ResNet50_Weights.DEFAULT)
+            self.model = resnet50(weights=None)
 
             if self.config.freeze_backbone:
                 for param in self.model.parameters():

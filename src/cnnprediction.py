@@ -45,7 +45,9 @@ class FoodPrediction:
 
             model = CustomCNN()
 
-            state_dict = torch.load(self.model_path, map_location=self.device)
+            state_dict = torch.load(
+                self.model_path, map_location="cpu", weights_only=True
+            )
 
             model.load_state_dict(state_dict)
 
